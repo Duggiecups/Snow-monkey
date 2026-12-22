@@ -1,7 +1,16 @@
 <!DOCTYPE html>
 <html>
+<head>
+  <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
+</head>
 <body>
-<h1>SNOW MONKEYS</h1>
-<p>Hello</p>
+  <a-scene>
+    <a-sky color="#87CEEB"></a-sky>
+    <a-plane position="0 0 -4" rotation="-90 0 0" width="20" height="20" color="#7CFC00"></a-plane>
+    <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9"></a-box>
+    <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E"></a-sphere>
+    <a-cylinder position="1 0.75 -3" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>
+    <a-entity position="0 1.6 0" camera look-controls></a-entity>
+  </a-scene>
 </body>
 </html>
