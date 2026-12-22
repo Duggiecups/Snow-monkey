@@ -6,19 +6,23 @@
 <body>
   <a-scene>
     <a-sky color="#B0E0E6"></a-sky>
-    <a-plane position="0 0 -10" rotation="-90 0 0" width="40" height="40" color="#F0F8FF"></a-plane>
-    <a-box position="0 2 -15" width="8" height="4" depth="8" color="#FFFFFF"></a-box>
-    <a-cone position="-5 1 -12" radius-bottom="3" radius-top="0" height="6" color="#E0FFFF"></a-cone>
-    <a-cone position="6 1.5 -18" radius-bottom="4" radius-top="0" height="8" color="#F5F5F5"></a-cone>
-    <!-- Better monkey placeholder -->
-    <a-sphere position="0 1.1 -5" radius="0.45" color="#8B4513"></a-sphere>
-    <a-sphere position="0 1.65 -5" radius="0.28" color="#A0522D"></a-sphere>
-    <a-sphere position="-0.12 1.75 -5.22" radius="0.07" color="#000000"></a-sphere>
-    <a-sphere position="0.12 1.75 -5.22" radius="0.07" color="#000000"></a-sphere>
-    <a-cylinder position="0 1.55 -5.3" rotation="90 0 0" radius="0.06" height="0.15" color="#FFB6C1"></a-cylinder>
-    <a-sphere position="-0.4 1.2 -5" radius="0.12" color="#8B4513"></a-sphere>
-    <a-sphere position="0.4 1.2 -5" radius="0.12" color="#8B4513"></a-sphere>
-    <a-entity position="0 1.6 0" camera look-controls></a-entity>
+    <!-- Snowy ground and slope -->
+    <a-plane position="0 0 -20" rotation="-90 0 0" width="80" height="80" color="#F0F8FF"></a-plane>
+    <a-box position="0 -2 -25" rotation="-15 0 0" width="30" height="1" depth="40" color="#FFFFFF"></a-box>
+    <a-cone position="-8 1 -20" radius-bottom="5" radius-top="0" height="10" color="#E0FFFF"></a-cone>
+    <a-cone position="10 2 -30" radius-bottom="6" radius-top="0" height="12" color="#F5F5F5"></a-cone>
+    <!-- Simple monkey (no legs) -->
+    <a-sphere position="0 1.5 -5" radius="0.4" color="#8B4513"></a-sphere>
+    <a-sphere position="0 2.0 -5" radius="0.25" color="#A0522D"></a-sphere>
+    <a-sphere position="-0.1 2.1 -5.2" radius="0.06" color="#000000"></a-sphere>
+    <a-sphere position="0.1 2.1 -5.2" radius="0.06" color="#000000"></a-sphere>
+    <a-cylinder position="0 1.9 -5.3" rotation="90 0 0" radius="0.05" height="0.12" color="#FFB6C1"></a-cylinder>
+    <a-sphere position="-0.35 1.6 -5" radius="0.1" color="#8B4513"></a-sphere>
+    <a-sphere position="0.35 1.6 -5" radius="0.1" color="#8B4513"></a-sphere>
+    <!-- Player with movement -->
+    <a-entity id="rig" position="0 1.6 0" movement-controls="speed: 0.2">
+      <a-entity camera look-controls position="0 1.6 0"></a-entity>
+    </a-entity>
   </a-scene>
 </body>
 </html>
